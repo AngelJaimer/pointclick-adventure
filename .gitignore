@@ -1,0 +1,6 @@
+# build artifacts (in case anything is built inside the bundled kit)
+kit/node_modules/
+kit/dist/
+node_modules/
+dist/
+.DS_Store
